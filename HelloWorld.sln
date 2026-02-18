@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HelloWorld", "HelloWorld.csproj", "{5082FA0B-EAB0-978A-084C-F92A05706358}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JohnnieWalker.BddTests", "JohnnieWalker.BddTests\JohnnieWalker.BddTests.csproj", "{895ADD76-CD9E-4A7F-5DE6-AD46924548E4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5082FA0B-EAB0-978A-084C-F92A05706358}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5082FA0B-EAB0-978A-084C-F92A05706358}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5082FA0B-EAB0-978A-084C-F92A05706358}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5082FA0B-EAB0-978A-084C-F92A05706358}.Release|Any CPU.Build.0 = Release|Any CPU
+		{895ADD76-CD9E-4A7F-5DE6-AD46924548E4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{895ADD76-CD9E-4A7F-5DE6-AD46924548E4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{895ADD76-CD9E-4A7F-5DE6-AD46924548E4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{895ADD76-CD9E-4A7F-5DE6-AD46924548E4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0B7CC23A-81BF-4F09-9435-DC285AF08210}
+	EndGlobalSection
+EndGlobal
